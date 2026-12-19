@@ -39,9 +39,9 @@ if [[ ! -f "${BITCOIN_ENV_FILE}" ]]; then
 	fi
 	
 	if [[ -z ${BITCOIN_RPC_USER+x} ]] || [[ -z ${BITCOIN_RPC_PASS+x} ]] || [[ -z ${BITCOIN_RPC_AUTH+x} ]]; then
-		BITCOIN_RPC_USER="jvx2"
-		BITCOIN_RPC_PASS="teste2"
-		BITCOIN_RPC_AUTH="jvx2:teste2"
+		BITCOIN_RPC_USER="your_rpc_user"
+		BITCOIN_RPC_PASS="your_rpc_password"
+		BITCOIN_RPC_AUTH="your_rpc_auth"
 	fi
 
 	echo "export APP_BITCOIN_NETWORK='${BITCOIN_NETWORK}'"		>  "${BITCOIN_ENV_FILE}"
